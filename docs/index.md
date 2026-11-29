@@ -56,14 +56,16 @@ Hexpansions are accessories that plug into the badge's expansion connectors. Alm
 <div class="scroll-container admonition info">
 <!--hexpansions-start-->
   <span class="img-container pinned">
-    <img src="https://blog.emfcamp.org/images/2026-badge-photos/keebdeck_prototype.jpeg" loading="lazy" alt="Keyboard hexpansion prototype with Tildagon badge" data-title="Keebdexspansion by sodoku and davedarko" data-description=".custom-desc-keyboard-hexpansion">
-    <span class="label"><a href="https://www.emfcamp.org/tickets/badge">Keebdexspansion</a> by sodoku, davedarko, and kliment</span>
+    <img src="https://blog.emfcamp.org/images/2026-badge-photos/keebdeck_prototype.jpeg" loading="lazy" alt="Keyboard hexpansion prototype with Tildagon badge" data-title="Keebdexspansion by sodoku, davedarko, and kliment" data-description=".custom-desc-keebdexspansion">
+    <span class="label">Keebdexspansion by sodoku, davedarko, and kliment</span>
     <span class="buyme"><a href="https://www.emfcamp.org/tickets/badge"><p>💰 BUY HERE</p></a></span>
-    <span class="viewme"><a href="https://github.com/davedarko/KeebDeckHexpansion"><p>👀 VIEW FILES</p></a></span>
-    <div class="glightbox-desc custom-desc-keyboard-hexpansion">
+    <span class="viewme"><a href="https://github.com/emfcamp/Keebdexpansion"><p>👀 VIEW HARDWARE</p></a></span>
+    <span class="viewme"><a href="https://github.com/emfcamp/hexpansion-firmwares/tree/main/0xbad3/0x4eeb"><p>👀 VIEW FIRMWARE</p></a></span>
+    <div class="glightbox-desc custom-desc-keebdexspansion">
       <div class="detailbuttons">
         <span class="buyme"><a href="https://www.emfcamp.org/tickets/badge"><p>💰 BUY HERE</p></a></span>
-        <span class="viewme"><a href="https://github.com/davedarko/KeebDeckHexpansion"><p>👀 VIEW FILES</p></a></span>
+        <span class="viewme"><a href="https://github.com/emfcamp/Keebdexpansion"><p>👀 VIEW HARDWARE</p></a></span>
+        <span class="viewme"><a href="https://github.com/emfcamp/hexpansion-firmwares/tree/main/0xbad3/0x4eeb"><p>👀 VIEW FIRMWARE</p></a></span>
       </div>
     </div>
   </span>
