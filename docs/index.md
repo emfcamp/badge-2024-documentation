@@ -337,14 +337,15 @@ Hexpansions are accessories that plug into the badge's expansion connectors. Alm
     <span class="label">SD card hexpansion by DuncanT</span>
   </span>
   <span class="img-container collapsible collapsed">
-    <img src=" ../../images/hexpansions/keebdeck-hexpansion.jpg" loading="lazy" alt="KeebDeck keyboard hexpansion Prototype with Tildagon badge" data-title="KeebDeck Hexpansion by davedarko and sodoku" data-description=".custom-desc-keebdeck">
-    <span class="label"><a href="https://github.com/davedarko/KeebDeckHexpansion">KeebDeck Hexpansion Prototype</a> by davedarko and sodoku</span>
-    <span class="viewme"><a href="https://github.com/davedarko/KeebDeckHexpansion"><p>👀 VIEW FILES</p></a></span>
+    <img src=" ../../images/hexpansions/keebdeck-hexpansion.jpg" loading="lazy" alt="KeebDeck keyboard hexpansion Prototype with Tildagon badge" data-title="KeebDeck Hexpansion Prototype by davedarko and sodoku" data-description=".custom-desc-keebdeck">
+    <span class="label">KeebDeck Hexpansion Prototype by davedarko and sodoku</span>
+    <span class="viewme"><a href="https://github.com/davedarko/KeebDeckHexpansion"><p>👀 VIEW HARDWARE</p></a></span>
+    <span class="viewme"><a href="https://github.com/sodoku/tildagon-keebdexpansion"><p>👀 VIEW SOFTWARE</p></a></span>
     <div class="glightbox-desc custom-desc-keebdeck">
       <p>Full-layout keyboard hexpansion using the <a href="https://www.solder.party/docs/keebdeck/keyboard/">solder.party KeebDeck</a>, with RGB-backlit keys for typing in text inputs. Hardware by Dave; software by sodoku.</p>
-      <p>Software: <a href="https://github.com/sodoku/tildagon-keebdexpansion">tildagon-keebdexpansion</a></p>
       <div class="detailbuttons">
-        <span class="viewme"><a href="https://github.com/davedarko/KeebDeckHexpansion"><p>👀 VIEW FILES</p></a></span>
+        <span class="viewme"><a href="https://github.com/davedarko/KeebDeckHexpansion"><p>👀 VIEW HARDWARE</p></a></span>
+        <span class="viewme"><a href="https://github.com/sodoku/tildagon-keebdexpansion"><p>👀 VIEW SOFTWARE</p></a></span>
       </div>
     </div>
   </span>
