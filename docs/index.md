@@ -291,8 +291,15 @@ Hexpansions are accessories that plug into the badge's expansion connectors. Alm
   </span>
   <span class="img-container collapsible collapsed">
     <img src=" ../../images/hexpansions/smol-breakout.jpeg" loading="lazy" alt="Two smol breakout hexpansions, showing both sides" data-title="Smol breakout hexpansion by Dan Nixon" data-description="">
-    <span class="label">Smol breakout hexpansion by Dan</span>
+    <span class="label">Smol breakout hexpansion by Dan Nixon</span>
+    <span class="buyme"><a href="https://www.tindie.com/products/dannixon/3x-smol-breakout-hexpansions-for-emf-camp-tildagon/"><p>💰 BUY HERE</p></a></span>
     <span class="viewme"><a href="https://github.com/DanNixon/smol-breakout-hexpansion"><p>👀 VIEW FILES</p></a></span>
+    <div class="glightbox-desc custom-desc-dual-sd-hexpansion">
+      <div class="detailbuttons">
+        <span class="buyme"><a href="https://www.tindie.com/products/dannixon/3x-smol-breakout-hexpansions-for-emf-camp-tildagon/"><p>💰 BUY HERE</p></a></span>
+        <span class="viewme"><a href="https://github.com/DanNixon/smol-breakout-hexpansion"><p>👀 VIEW FILES</p></a></span>
+      </div>
+    </div>
   </span>
   <span class="img-container collapsible collapsed">
     <img src=" ../../images/hexpansions/jwst-hexpansion.jpg" loading="lazy" alt="Tildagon badge surrounded by yellow hexagons in James Webb Space Telescope mirror style" data-title="James Webb Space Telescope hexpansion by Ben C" data-description=".custom-desc-jwst-hexpansion">
