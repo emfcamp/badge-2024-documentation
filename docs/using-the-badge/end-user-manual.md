@@ -39,7 +39,7 @@ Hexpansions must be **1mm thick** to fit properly. If yours is not detected, see
 
 ### Power on
 
-To power on your badge, press and hold the bottom button designated _bat_ (the designation is on the back of the badge) for 2 seconds.
+To power on your badge, press and hold the bottom button designated _bat_ (the designation is on the back of the badge) for 2 seconds or connect the badge to USB power on USB in.
 
 ### Navigate the menu
 
@@ -49,7 +49,14 @@ Use the buttons **A** (`UP`) and **D** (`DOWN`) to move up and down in the menu.
 
 ### Power off
 
-To power off the badge, select the menu item **Power off**.
+To power off the badge, select the menu item **Power**.
+The Power App has a few options for powering down the badge:
+* PowerOff - Turns off the badge. no power is drawn from USB if connected.
+* Standby - Charges the badge, then goes into Power Off.
+* Booploader - Puts the badge into booploader to flash firmware.
+* Storage - Charges or discharges the battery to reach a storage voltage for long term storage of the badge.
+
+Standby and storage modes allow the screen to be blanked by pressing any button other than **F** (`CANCEL`) or **E** (`LEFT`) 
 
 If your screen is broken, follow the steps in [Turn off badge with broken screen](./common-problems.md#turn-off-badge-with-broken-screen).
 
